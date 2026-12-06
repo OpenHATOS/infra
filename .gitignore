@@ -1,0 +1,28 @@
+# Node and Wrangler
+node_modules/
+.wrangler/
+.dev.vars*
+
+# Terraform / OpenTofu
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfplan
+crash.log
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Secrets: never commit private keys or tokens
+.env
+.env.*
+*.pem
+*.key
+*.p12
+secrets/
+
+# OS and editor files
+.DS_Store
+.idea/
+.vscode/
