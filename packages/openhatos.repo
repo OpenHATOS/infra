@@ -1,0 +1,7 @@
+[openhatos]
+name=OpenHATOS packages for Fedora $releasever - $basearch
+baseurl=https://packages.openhatos.org/rpm/fedora/$releasever/$basearch/
+enabled=1
+gpgcheck=1
+repo_gpgcheck=1
+gpgkey=https://packages.openhatos.org/openhatos-archive.asc

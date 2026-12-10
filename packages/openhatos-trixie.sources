@@ -1,0 +1,5 @@
+Types: deb
+URIs: https://packages.openhatos.org/apt/
+Suites: trixie
+Components: main
+Signed-By: /etc/apt/keyrings/openhatos-archive.asc
