@@ -3,15 +3,15 @@
 Infrastructure as code for [HATOS](https://github.com/openhatos) and
 `openhatos.org`.
 
-**Status:** stub. Nothing here is applied yet.
+**Status:** The [OpenHATOS package repositories](packages/README.md) are live
+at `packages.openhatos.org`. Other infrastructure is still planned.
 
 ## Planned contents
 
 - Cloudflare configuration: Workers, R2 buckets, DNS records and redirect
   rules for `openhatos.org`.
 - Release endpoints: `updates.openhatos.org` (signed TUF update repository),
-  `images.openhatos.org` (SD images and catalogue) and `pkgs.openhatos.org`
-  (apt and dnf repositories for the imager).
+  and `images.openhatos.org` (SD images and catalogue).
 - Public signing keys and their fingerprints, and update-channel policy.
 - Scripts that apply repository rulesets across the org.
 

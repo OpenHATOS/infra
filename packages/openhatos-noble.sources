@@ -1,0 +1,5 @@
+Types: deb
+URIs: https://packages.openhatos.org/apt/
+Suites: noble
+Components: main
+Signed-By: /etc/apt/keyrings/openhatos-archive.asc
